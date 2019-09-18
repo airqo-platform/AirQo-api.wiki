@@ -51,7 +51,7 @@ git pull --rebase upstream master
 ```
 
 Create a new topic branch from `master` using the naming convention `[type]-[issue/task-number/name]`
-to help us keep track of your contribution scope. The names should not exceed three words for easy readability.
+to help us keep track of your contribution scope. The names should not exceed three words for easy readability. Make sure you use git rebase instead of git merge while updating your branch with the master.
 
 ```
 git checkout -b issue-23
