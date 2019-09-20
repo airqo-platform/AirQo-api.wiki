@@ -1,6 +1,6 @@
 Welcome to the AirQo-api wiki!
 ## Project Description
-![System Architecture Diagram](./docs/img/architecture-diagram.png)
+![System Architecture Diagram](https://github.com/airqo-platform/AirQo-api/blob/master/docs/img/architecture-diagram.png)
 
 ## Technical Constraints
 * Clients connect to the app server through their mobile phones. Memory and performance are limited by their hardware.
