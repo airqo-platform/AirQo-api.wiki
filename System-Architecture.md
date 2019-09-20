@@ -54,3 +54,4 @@ Welcome to the AirQo-api wiki!
 * Middlewares
 
 ## Deployment View
+![Deployment View](https://github.com/airqo-platform/AirQo-api/blob/master/docs/img/deployment-view.png)
