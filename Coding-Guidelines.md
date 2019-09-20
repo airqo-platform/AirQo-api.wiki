@@ -1,6 +1,6 @@
 # Contributing to AirQo
 
-The following is a set of guidelines to contribute to AirQo, which is
+The following is a set of guidelines to contribute to AirQo-api, which is
 hosted on the [AirQo Organization](https://github.com/airqo-platform) on GitHub.
 
 
