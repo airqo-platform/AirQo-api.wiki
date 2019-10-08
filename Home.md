@@ -78,3 +78,6 @@ git push origin issue-[issue-number]
 
 [Open a Pull Request](https://help.github.com/articles/using-pull-requests/) with a clear title
 and detailed description.
+
+## Style Guides
+Basing on the framework and language you are using to develop any microservice, please ensure that you follow the [Style Guide](http://google.github.io/styleguide/) for that language accordingly. 
