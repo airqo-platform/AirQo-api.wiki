@@ -79,5 +79,34 @@ git push origin issue-[issue-number]
 [Open a Pull Request](https://help.github.com/articles/using-pull-requests/) with a clear title
 and detailed description.
 
+### Pull Request Definition Template
+* What does this PR do?
+
+This PR fixes an issue in one of our systems.
+***
+
+* What JIRA task is related to this PR?
+
+The link to the JIRA board task is here. Or just mention the JIRA card number.
+***
+
+
+* How do I test out this PR?
+
+
+Git clone this repo
+`cd AirQo-api/src/crazy-service`
+Then run `npm install` to get all the necessary dependencies
+Afterwards run `npm run test` to test out the end points using any REST client tool available to you. 
+***
+
+
+* Which end points should are ready for testing?
+
+
+**partial url:** /api/v1/checking/crazy
+***
+
+
 ## Style Guides
 Basing on the framework and language you are using to develop any microservice, please ensure that you follow the [Style Guide](http://google.github.io/styleguide/) for that language accordingly. 
