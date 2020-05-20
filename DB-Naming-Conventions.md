@@ -17,10 +17,10 @@ Never use spaces, embedded characters or reserved names because they can confuse
 [source]-[state]-[description]
 
 ## 2.1 Source
-The source can either be external or internal
+The source can either be **_external_** or **_internal_**
 
 ## 2.2 State
-The state can either be raw or processed.
+The state can either be **_raw_** or **_processed_**.
 
 ## 2.3 description
 This is more information to help in the easy identification of the data it contains. The name can be separated by underscores.
