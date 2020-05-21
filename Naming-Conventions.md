@@ -7,6 +7,8 @@ This is an overview of all the naming conventions at AirQo. In case you want to 
 The convention is:
 `[source]-[state]-[description]`
 
+Each section of the naming convention is explained in the subsections below:
+
 ### 2.1.1 Source
 The source can either be **_external_** or **_internal_**
 
