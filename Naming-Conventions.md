@@ -21,7 +21,7 @@ This is more information to help in the easy identification of the data it conta
 ### 2.1.4 Examples
 * Example One
 
-You are requested to store weather forecast data from an external site. This data contains rainfall and humidity measurements. According to the AirQo naming convention, the name can be:` external-raw-weather_forecast_wakiwi`
+You are requested to store weather forecast data from an external site. This data contains rainfall and humidity measurements. According to the AirQo naming convention, the name can be:` External-raw-weather_forecast_wakiwi`
 
 ### 2.1.5 More considerations
 * Temporary Names
@@ -50,3 +50,35 @@ to help us keep track of your contribution scope. The names should not exceed th
 git checkout -b issue-23
 git checkout -b feature-adding-users
 ```
+
+## 2.3 Files
+### 2.3.1 Delimiting Words
+Underscores and Spaces may make it harder to find a file. Removing them reduces the length of the file name, but by using capital letters to differentiate between the words the file name is still readily recognisable. Where capitalised acronyms are used in file names, the acronym should appear in capitals and the first letter of the following word should also be capitalised.
+
+### 2.3.2 Short file names
+Long file names mean long file paths and long URLs which increase the likelihood of error, are more difficult to remember and recognise. Some words add length to a file name but do not contribute towards the meaning, for example words like “the”, “a”, and “and”. Where the remaining file name is still meaningful within the context of the file directory these elements can be removed.
+
+### 2.3.3 Using Dates in file names
+Giving the dates back to front means that the chronological order of the records is maintained when the file names are listed in the file directory. This helps when trying to retrieve the latest dated record
+
+### 2.3.4 Ordering of elements
+The elements to be included in a file name should be ordered according to the way in which the record will be retrieved during the course of every day business. For example, if the records are retrieved according to their date, the date element should appear first. If the records are retrieved according to their description, the description element should appear first.
+
+### 2.3.5 Version numbers
+Where applicable, version number must always appear in file names.
+To maintain the numeric order when file names include numbers it is important to include the zero for numbers 0-9. This helps to retrieve the latest record number. i.e. 01, 02 … 99, unless it is a year or another number with more than two digits.
+
+### 2.3.6 Meaningful names
+Folder names should indicate the folder’s contents and reflect the functions, activities and transactions that you carry out. Avoid using team names as the basis for folder names as your organisational structure may change; and, vague names like Misc.
+
+### 2.3.7 More considerations
+- Even if your operating system allows you, don't save files containing these characters   * : \ / < > | " ? [ ] ; = + & £ $ . You may encounter difficulties searching for or opening them so they are best avoided.
+- Don't use initials, abbreviations and codes that are not commonly understood.
+-  Avoid using common words such as ‘draft’ or ‘letter’ at the start of file names, unless doing so will make it easier to retrieve the record. 
+- Avoid unnecessary repetition and redundancy in file names and file paths
+
+### 2.3.8 Reference Notes
+- [Probably the best file naming convention ever](https://www2.staffingindustry.com/eng/Editorial/Archived-Blog-Posts/Adam-Pode-s-Blog/Probably-the-best-file-naming-convention-ever)
+
+
+
