@@ -24,7 +24,6 @@ For detailed information on how to use the API, please refer to the [AirQo API D
 | **Free Tier**    | $0/month         | Limited access to recent measurements               |
 | **Standard Tier**| $50/month        | Access to recent and historical measurements        |
 | **Premium Tier** | $150/month       | All Standard Tier features                          |
-| **Enterprise Tier**| Custom pricing  | All Premium Tier features                           |
 
 ---
 
