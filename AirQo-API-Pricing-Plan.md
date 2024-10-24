@@ -1,4 +1,4 @@
-# AirQo API Pricing Plan
+# AirQo Research API Pricing Plan
 
 **Version:** 1.0.5  
 
