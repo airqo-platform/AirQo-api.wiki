@@ -4,7 +4,7 @@
 
 ## Introduction
 
-The AirQo API provides developers with access to real-time and historical air quality data collected from various sensors deployed in urban areas. This API enables users to integrate air quality measurements into their applications, facilitating informed decision-making and promoting environmental awareness.
+The "AirQo Research" hereinafter  referred to as "AirQo" API provides developers with access to real-time and historical air quality data collected from various sensors deployed in urban areas. This API enables users to integrate air quality measurements into their applications, facilitating informed decision-making and promoting environmental awareness.
 
 For detailed information on how to use the API, please refer to the [AirQo API Documentation](https://docs.airqo.net/airqo-rest-api-documentation).
 
