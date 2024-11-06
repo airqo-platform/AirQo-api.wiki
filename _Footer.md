@@ -1,0 +1,1 @@
+[Terms of Service](https://airqo.net/legal?tab=terms) | [Privacy Policy](https://airqo.net/legal?tab=privacy) | [AirQo Data](https://airqo.net/legal?tab=airqoData) [Payment Terms](https://airqo.net/legal?tab=airqoPayments)
