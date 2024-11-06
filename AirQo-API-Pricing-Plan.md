@@ -32,5 +32,3 @@ For detailed information on how to use the API, please refer to the [AirQo API D
 - All plans include access to the AirQo API documentation.
 - Transitioning to paid services will help ensure sustainability and continued development of the AirQo API.
 - For inquiries or custom pricing, please contact us at [support@airqo.net](mailto:support@airqo.net).
-
-[Terms of Service](https://airqo.net/legal?tab=terms) | [Privacy Policy](https://airqo.net/legal?tab=privacy) | [AirQo Data](https://airqo.net/legal?tab=airqoData) [Payment Terms](https://airqo.net/legal?tab=airqoPayments)
